@@ -2,11 +2,6 @@
 
 This project implements a small retail ETL pipeline that combines grocery sales data with an enrichment dataset, cleans and filters the result, and exports analysis-ready CSV files.
 
-The default pipeline run has been verified in this workspace with:
-
-```bash
-"d:/TI/Datacamp Projects/Retail Pipeline/.venv/Scripts/python.exe" pipeline.py
-```
 
 ## Project Summary
 
